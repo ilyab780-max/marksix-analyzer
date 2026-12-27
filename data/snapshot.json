@@ -1,17 +1,17 @@
 {
   "updatedAt": "2026-09-05T21:45:00+08:00",
   "latest": {
-    "issue": "26/136",
-    "date": "2026-12-24",
+    "issue": "26/137",
+    "date": "2026-12-27",
     "main": [
-      8,
-      24,
+      1,
+      3,
+      17,
+      25,
       26,
-      27,
-      40,
-      46
+      33
     ],
-    "special": 39
+    "special": 11
   },
   "sampleCount": 50,
   "hotNumber": 7,
@@ -94,20 +94,20 @@
     35,
     47
   ],
-  "checkedAt": "2026-12-27T07:04:57.869Z",
+  "checkedAt": "2026-12-27T14:28:14.991Z",
   "source": "香港赛马会",
   "sourceUrl": "https://bet.hkjc.com/ch/marksix/results",
   "statisticsAsOf": "2026-09-05",
   "nextDraw": {
-    "basedOnIssue": "26/136",
-    "issue": "26/137",
-    "date": "2026-12-27",
-    "weekday": "星期日",
+    "basedOnIssue": "26/137",
+    "issue": "27/001",
+    "date": "2027-01-02",
+    "weekday": "星期六",
     "time": null,
     "timeZone": "Asia/Hong_Kong",
     "status": "date_confirmed",
     "source": "香港赛马会",
     "sourceUrl": "https://bet.hkjc.com/ch/marksix",
-    "checkedAt": "2026-12-27T07:04:58.290Z"
+    "checkedAt": "2026-12-27T14:28:15.210Z"
   }
 }
